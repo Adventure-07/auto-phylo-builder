@@ -1,0 +1,32 @@
+AUTOMATED PHYLOGENETICS REPORT
+==============================
+Evolutionary Model  : K2P
+Bootstrap Replicates: 100
+
+Neighbor-Joining (NJ) Newick:
+((Human_HBB:0.00000,(Human_HBD:0.04273,Human_HBG1:0.24196)65:0.03473)49:0.01670,(Gorilla_HBB:0.00000,Human_HBA1:1.75015)49:0.01670);
+
+NJ Cladogram:
+[Root]
+├── ● (0.0167) [boot=49%]
+│   ├── Human_HBB (0.0000)
+│   └── ● (0.0347) [boot=65%]
+│       ├── Human_HBD (0.0427)
+│       └── Human_HBG1 (0.2420)
+└── ● (0.0167) [boot=49%]
+    ├── Gorilla_HBB (0.0000)
+    └── Human_HBA1 (1.7502)
+
+UPGMA Newick:
+(Human_HBA1:0.94845,(Human_HBG1:0.14270,(Human_HBD:0.03571,(Human_HBB:0.00119,Gorilla_HBB:0.00119)100:0.03451)100:0.10699)100:0.80575);
+
+UPGMA Cladogram:
+[Root]
+├── Human_HBA1 (0.9484)
+└── ● (0.8057) [boot=100%]
+    ├── Human_HBG1 (0.1427)
+    └── ● (0.1070) [boot=100%]
+        ├── Human_HBD (0.0357)
+        └── ● (0.0345) [boot=100%]
+            ├── Human_HBB (0.0012)
+            └── Gorilla_HBB (0.0012)

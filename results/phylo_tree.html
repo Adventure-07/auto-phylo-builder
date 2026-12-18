@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Auto-Phylo Builder — Phylogenetic Tree Report</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 2rem auto; max-width: 920px; background: #fffaf3; color: #1c1917; padding: 0 1rem; }
+  .card { background: #ffffff; border: 1px solid #fed7aa; border-radius: 14px; padding: 1.25rem; margin-top: 1rem; }
+  pre { background: #fff7ed; border: 1px solid #fed7aa; padding: 0.9rem; border-radius: 10px; overflow-x: auto; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+  <h1>Automated Phylogenetics Report (K2P · 100 Bootstraps)</h1>
+  <div class="card">
+    <h2>Neighbor-Joining (NJ) Phylogram</h2>
+    <svg viewBox="0 0 720 305" width="100%" xmlns="http://www.w3.org/2000/svg"><line x1="40.0" y1="79.5" x2="40.0" y2="206.0" stroke="#0d9488" stroke-width="2" /><line x1="40.0" y1="79.5" x2="44.4" y2="79.5" stroke="#0d9488" stroke-width="2" /><line x1="44.4" y1="45.0" x2="44.4" y2="114.0" stroke="#0d9488" stroke-width="2" /><line x1="44.4" y1="45.0" x2="47.1" y2="45.0" stroke="#0d9488" stroke-width="2" /><circle cx="47.1" cy="45.0" r="4.5" fill="#ea580c" /><text x="57.1" y="49.0" font-size="13" font-weight="600" fill="#1c1917">Human_HBB</text><line x1="44.4" y1="114.0" x2="53.7" y2="114.0" stroke="#0d9488" stroke-width="2" /><line x1="53.7" y1="91.0" x2="53.7" y2="137.0" stroke="#0d9488" stroke-width="2" /><line x1="53.7" y1="91.0" x2="65.0" y2="91.0" stroke="#0d9488" stroke-width="2" /><circle cx="65.0" cy="91.0" r="4.5" fill="#ea580c" /><text x="75.0" y="95.0" font-size="13" font-weight="600" fill="#1c1917">Human_HBD</text><line x1="53.7" y1="137.0" x2="118.0" y2="137.0" stroke="#0d9488" stroke-width="2" /><circle cx="118.0" cy="137.0" r="4.5" fill="#ea580c" /><text x="128.0" y="141.0" font-size="13" font-weight="600" fill="#1c1917">Human_HBG1</text><text x="47.7" y="107.0" text-anchor="end" font-size="11" font-family="monospace" fill="#c2410c">65%</text><text x="38.4" y="72.5" text-anchor="end" font-size="11" font-family="monospace" fill="#c2410c">49%</text><line x1="40.0" y1="206.0" x2="44.4" y2="206.0" stroke="#0d9488" stroke-width="2" /><line x1="44.4" y1="183.0" x2="44.4" y2="229.0" stroke="#0d9488" stroke-width="2" /><line x1="44.4" y1="183.0" x2="47.1" y2="183.0" stroke="#0d9488" stroke-width="2" /><circle cx="47.1" cy="183.0" r="4.5" fill="#ea580c" /><text x="57.1" y="187.0" font-size="13" font-weight="600" fill="#1c1917">Gorilla_HBB</text><line x1="44.4" y1="229.0" x2="510.0" y2="229.0" stroke="#0d9488" stroke-width="2" /><circle cx="510.0" cy="229.0" r="4.5" fill="#ea580c" /><text x="520.0" y="233.0" font-size="13" font-weight="600" fill="#1c1917">Human_HBA1</text><text x="38.4" y="199.0" text-anchor="end" font-size="11" font-family="monospace" fill="#c2410c">49%</text></svg>
+  </div>
+  <div class="card">
+    <h2>Newick String</h2>
+    <pre>((Human_HBB:0.00000,(Human_HBD:0.04273,Human_HBG1:0.24196)65:0.03473)49:0.01670,(Gorilla_HBB:0.00000,Human_HBA1:1.75015)49:0.01670);</pre>
+  </div>
+</body>
+</html>
